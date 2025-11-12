@@ -1,0 +1,9 @@
+.card-car {
+  border: 1px solid #e6e6e6;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #fff;
+}
+.card-car img { width: 100%; height: 140px; object-fit: cover; border-radius: 4px; }
+.card-car h3 { margin: 8px 0; font-size: 1rem; }

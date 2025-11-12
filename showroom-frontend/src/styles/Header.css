@@ -1,0 +1,14 @@
+.app-header {
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #e6e6e6;
+  background: #fff;
+}
+.app-header .brand {
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+.app-header nav a {
+  margin-left: 12px;
+  color: #333;
+  text-decoration: none;
+}

@@ -1,0 +1,6 @@
+.search-bar {
+  display: flex;
+  gap: 8px;
+}
+.search-bar input { padding: 8px 10px; flex: 1; }
+.search-bar button { padding: 8px 12px; }
