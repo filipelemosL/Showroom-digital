@@ -1,0 +1,53 @@
+{
+  "React TSX Component (base)": {
+    "scope": "typescriptreact,javascriptreact",
+    "prefix": "rcomp",
+    "body": [
+      "import React${1:, { useState, useEffect }} from 'react';",
+      "",
+      "type ${2:Props} = {",
+      "  ${3:// props here}",
+      "};",
+      "",
+      "const ${4:ComponentName}: React.FC<${2:Props}> = ({ ${5} }) => {",
+      "  const [${6:state}, ${7:setState}] = useState<${8:any}>(${9:null});",
+      "",
+      "  useEffect(() => {",
+      "    ${10:// side effect here}",
+      "  }, [${11}]);",
+      "",
+      "  return (",
+      "    <div className=\"${12:component}\">",
+      "      ${13:/* content */}",
+      "    </div>",
+      "  );",
+      "};",
+      "",
+      "export default ${4:ComponentName};"
+    ],
+    "description": "Base React TSX functional component with props, useState and useEffect"
+  },
+
+  "React useState hook": {
+    "scope": "typescriptreact,javascriptreact",
+    "prefix": "ruse",
+    "body": [
+      "const [${1:state}, ${2:setState}] = useState<${3:any}>(${4:null});"
+    ],
+    "description": "Insert a typed useState declaration"
+  },
+
+  "React useEffect hook": {
+    "scope": "typescriptreact,javascriptreact",
+    "prefix": "reffect",
+    "body": [
+      "useEffect(() => {",
+      "  ${1:// effect here}",
+      "  return () => {",
+      "    ${2:// cleanup}",
+      "  };",
+      "}, [${3:dependencies}]);"
+    ],
+    "description": "Insert a useEffect with optional cleanup and dependencies"
+  }
+}
